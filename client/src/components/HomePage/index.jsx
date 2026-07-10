@@ -1,32 +1,32 @@
 import React, { useState, useEffect } from "react";
 import setModalMaxHeight from "../modal";
-
 import Navbar from "../navbar/Navbar";
-
 import Layout from "../Layout";
 
 import righthand from "../../img/righthand.png";
 import lefthand from "../../img/lefthand.png";
+import april22 from "../../img/april22.png";
+import loader1 from "../../img/loader1.gif";
 
-import btminus4 from "../../img/btminus4.png"
-import bt1 from "../../img/bt1.png"
-import bt2 from "../../img/bt2.png"
-import btminus1 from "../../img/btminus1.png"
-import btminus2 from "../../img/btminus2.png"
-import btminus3 from "../../img/btminus3.png"
-import bt02 from "../../img/bt02.png"
-import bt03 from "../../img/bt03.png"
-import bt04 from "../../img/bt04.png"
-import bt05 from "../../img/bt05.png"
-import bt06 from "../../img/bt06.png"
-import bt07 from "../../img/bt07.png"
-import bt08 from "../../img/bt08.png"
-import bt09 from "../../img/bt09.png"
-import bt10 from "../../img/bt10.png"
-import bt11 from "../../img/bt11.png"
-import bt12 from "../../img/bt12.png"
-import bt13 from "../../img/bt13.png"
-import oct31 from "../../img/oct31.png"
+import btminus4 from "../../img/btminus4.png";
+import bt1 from "../../img/bt1.png";
+import bt2 from "../../img/bt2.png";
+import btminus1 from "../../img/btminus1.png";
+import btminus2 from "../../img/btminus2.png";
+import btminus3 from "../../img/btminus3.png";
+import bt02 from "../../img/bt02.png";
+import bt03 from "../../img/bt03.png";
+import bt04 from "../../img/bt04.png";
+import bt05 from "../../img/bt05.png";
+import bt06 from "../../img/bt06.png";
+import bt07 from "../../img/bt07.png";
+import bt08 from "../../img/bt08.png";
+import bt09 from "../../img/bt09.png";
+import bt10 from "../../img/bt10.png";
+import bt11 from "../../img/bt11.png";
+import bt12 from "../../img/bt12.png";
+import bt13 from "../../img/bt13.png";
+import oct31 from "../../img/oct31.png";
 
 const mock = [
     {
@@ -130,7 +130,7 @@ const mock = [
         "\n" +
         "все в порядке, я скоро приеду. в прошлый раз мне пришлось идти пешком и в итоге я заблудился в метро, хотя шел по трамвайным путям. теперь не выйду, буду ехать и точно приеду.\n" +
         "\n" +
-        "но вот в чем проблема: проезжаю одну станцию и на остановке в��жу людей, они все ждут трамвай.\n" +
+        "но вот в чем проблема: проезжаю одну станцию и на остановке вижу людей, они все ждут трамвай.\n" +
         "я выхожу. спрашиваю у человека на остановке:\n" +
         "\n" +
         "-сколько стоит акация?\n" +
@@ -249,7 +249,7 @@ const mock = [
       noteName: "Бт/01",
       noteText:
         "Хочу на пальцах простыми словами объяснять что хорошо что плохо, только озадачивает инвертируемость этих понятий, на пальцах не объясняется, на полочки в голове не кладётся, кладётся в сундуки\n" +
-        "На чьих пальцах объяснить, на моих только пыльца звездная смешалась с твоей - нарвал полевых цветов. Быстрым касанием перемешались - как пятна бензина в луже в ней отражение поезда, поднимаю глаза - уже улетел вдогонку за золотым самолётом на станцию звёздный бульвар. Смотри на кончики своих в��лос, солнце их покрывает золотом, а пальцы как древесные круги, в детстве мама сказала так можно узнать сколько дереву лет. Раз два три, сбиваюсь, тонкие трещины сплетаются в одну, между собой закручиваются, твои волосы падают тебе на глаза, я не могу понять у дерева одна большая жизнь или много маленьких.\n" +
+        "На чьих пальцах объяснить, на моих только пыльца звездная смешалась с твоей - нарвал полевых цветов. Быстрым касанием перемешались - как пятна бензина в луже в ней отражение поезда, поднимаю глаза - уже улетел вдогонку за золотым самолётом на станцию звёздный бульвар. Смотри на кончики своих волос, солнце их покрывает золотом, а пальцы как древесные круги, в детстве мама сказала так можно узнать сколько дереву лет. Раз два три, сбиваюсь, тонкие трещины сплетаются в одну, между собой закручиваются, твои волосы падают тебе на глаза, я не могу понять у дерева одна большая жизнь или много маленьких.\n" +
         "Сладкого есть не хочется - забивает рецепторы, которые тебя ещё помнят. Хочется себя разломать на части как печенье, с которым я завязал, и найти внутри тебя, а не начинку. Земля ломает себя сама тоже, сталкивает тектонические плиты, эти слова я помню со школы, с высоты бросает сама на себя камни, почему я не могу так же? Тяну руку - можно? я знаю правильный ответ! Я - твой дом.",
       image: "bt07",
     },
@@ -365,7 +365,7 @@ const mock = [
         "Часовщик вставил себе в глаз стаканчик из-под игральных костей,\n" +
         "по мере себя увеличивал население городка.\n" +
         "Месиво изуродованной морали прятал впиджак на малиновой подкладке. В него прятался сам, застегивал изнутри и создавал свой город.\n" +
-        "Я говорю всем уйдите, но вокруг меня никого нет, говорю наверное голосам в голове и обществу из забытых мною и забывших меня людей, они удивляются, им больше некуда идти, кроме моей головы для них нет места и дома. Они удивляются, но не боятся, они знают, что я бессильна их выг��ать не могу. Улицы в моем городе меняются местами, вьются друг с другом змеями, им никогда не покинуть его. Заходи, тут приют для всех из моего прошлого, располагайся.\n" +
+        "Я говорю всем уйдите, но вокруг меня никого нет, говорю наверное голосам в голове и обществу из забытых мною и забывших меня людей, они удивляются, им больше некуда идти, кроме моей головы для них нет места и дома. Они удивляются, но не боятся, они знают, что я бессильна их выгнать не могу. Улицы в моем городе меняются местами, вьются друг с другом змеями, им никогда не покинуть его. Заходи, тут приют для всех из моего прошлого, располагайся.\n" +
         "\n" +
         "Стараясь понять, что происходит вокруг. Однажды она спросила:\n" +
         "- Мама, почему повсюду столько боли, страданий и горя? Для чего все это?\n" +
@@ -551,6 +551,52 @@ const mock = [
         "какой смысл смысла? примерно как и у всего другого. я прячу голову в подушку.",
       image: "bt13",
     },
+    {
+      id: 19,
+      noteName: "bt22april",
+      noteText:
+    "потекла по руке река\n" +
+    "малая слеза порезана\n" +
+    "между всех друзей\n" +
+    "и небесных тел\n" +
+    "соленая она\n" +
+    "мокрота\n" +
+    "\n" +
+    "веснушки на лице\n" +
+    "солнце на губах\n" +
+    "улыбка до ушей\n" +
+    "\n" +
+    "счастье требует\n" +
+    "молодых людей\n" +
+    "\n" +
+    "не едины мы есть\n" +
+    "в отце\n" +
+    "и матери\n" +
+    "но в творце\n" +
+    "\n" +
+    "в прошлой жизни\n" +
+    "мы жили в одном дворце\n" +
+    "\n" +
+    "мечтали об одном\n" +
+    "пошлеце\n" +
+    "    лжеце\n" +
+    "        льстеце\n" +
+    "\n" +
+    "надоест мысль\n" +
+    "о конце\n" +
+    "мучаем мертвеца\n" +
+    "\n" +
+    "в следующей жизни ты\n" +
+    "осоед\n" +
+    "душегрей дурноезж швед\n" +
+    "пчелоед почвовед цветоед\n" +
+    "обед наест бед\n" +
+    "плед пред бред\n" +
+    "\n" +
+    "огонь в себе пленя\n" +
+    "влюбишся снова в меня",
+      image: "april22",
+    },
   ];
 
 const imageMap = {
@@ -572,23 +618,47 @@ const imageMap = {
   bt11: bt11,
   bt12: bt12,
   bt13: bt13,
-  oct31: oct31
-}
+  oct31: oct31,
+  april22: april22
+};
 
 const HomePage = () => {
   const [notes, setNotes] = useState(mock);
   const [showButton, setShowButton] = useState(true);
   const [selectedNote, setSelectedNote] = useState(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 3500);
+
+    return () => clearTimeout(timer);
+  }, []);
 
   const fetchData = async () => {
     setNotes(mock);
     setShowButton(false);
   };
 
-  const Modal = ({ noteName, noteText, imageNote, closeModal }) => {
+  if (loading) {
+    return (
+      <div className="flex items-center justify-center h-screen">
+        <img 
+          src={loader1} 
+          alt="Loading" 
+          className="w-20 h-20" 
+        />
+      </div>
+    );
+  }
+
+    const Modal = ({ noteName, noteText, closeModal }) => {
     useEffect(() => {
       console.log(noteText);
+
       const modalContent = document.querySelector(".modal-content");
+
       if (modalContent && modalContent.scrollHeight) {
         setModalMaxHeight(".modal-content");
       }
@@ -598,7 +668,10 @@ const HomePage = () => {
       <div className="modal">
         <div className="modal-content">
           <div className="flex items-center justify-between py-2 mb-4 border-b">
-            <div className="text-gray-800 text-lg font-bold">{noteName}</div>
+            <div className="text-gray-800 text-lg font-bold">
+              {noteName}
+            </div>
+
             <button
               className="px-4 py-2 bg-black text-white rounded-lg"
               onClick={closeModal}
@@ -606,19 +679,28 @@ const HomePage = () => {
               закрыть
             </button>
           </div>
-          <div className="text-base" style={{ whiteSpace: 'pre-line' }}>{noteText}</div>
+
+          <div 
+            className="text-base"
+            style={{ whiteSpace: "pre-line" }}
+          >
+            {noteText}
+          </div>
         </div>
       </div>
     );
   };
 
+
   const closeModal = () => {
     setSelectedNote(null);
   };
 
+
   const handleNoteClick = (note) => {
     setSelectedNote(note);
   };
+
 
   const LeftSidebar = () => {
     return (
@@ -632,7 +714,7 @@ const HomePage = () => {
                   onClick={() => handleNoteClick(note)}
                   className={`${
                     note === selectedNote ? " font-bold " : ""
-                  } cursor-pointer border p-2 rounded-lg bg-gray-50 lg:bg-transparent lg:p-0 lg:border-none `}
+                  } cursor-pointer border p-2 rounded-lg bg-gray-50 lg:bg-transparent lg:p-0 lg:border-none`}
                 >
                   {note.noteName}
                 </li>
@@ -643,6 +725,7 @@ const HomePage = () => {
       </>
     );
   };
+
 
   const RigthSidebar = () => {
     return (
@@ -658,15 +741,17 @@ const HomePage = () => {
     );
   };
 
+
   const Center = () => {
     return (
       <>
         {!selectedNote && (
           <div className="flex flex-col gap-7 items-center justify-center h-full">
             <h2 className="text-xl font-semibold text-center">
-              бессмысленный текст, безымянный, безумный текст, бесполезный
-              текст, бессловесный, багровый текст, бывалый, бездомный текст,
-              безосудительный текст, больной, белый, балет, берлога, Бостон,
+              бессмысленный текст, безымянный, безумный текст,
+              бесполезный текст, бессловесный, багровый текст,
+              бывалый, бездомный текст, безосудительный текст,
+              больной, белый, балет, берлога, Бостон,
               биполярный, быдло
             </h2>
 
@@ -694,14 +779,30 @@ const HomePage = () => {
     );
   };
 
+
   return (
     <div>
       <Navbar />
-      <Layout leftSide={LeftSidebar} rightSide={RigthSidebar} center={Center} />
+
+      <Layout
+        leftSide={LeftSidebar}
+        rightSide={RigthSidebar}
+        center={Center}
+      />
+
       {showButton && (
         <div>
-          <img src={lefthand} alt="base" className="lefthand-image" />
-          <img src={righthand} alt="base" className="righthand-image" />
+          <img
+            src={lefthand}
+            alt="base"
+            className="lefthand-image"
+          />
+
+          <img
+            src={righthand}
+            alt="base"
+            className="righthand-image"
+          />
         </div>
       )}
     </div>
@@ -709,4 +810,3 @@ const HomePage = () => {
 };
 
 export default HomePage;
-
