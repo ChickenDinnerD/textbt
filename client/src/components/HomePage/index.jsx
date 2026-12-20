@@ -579,8 +579,8 @@ const mock = [
     "\n" +
     "мечтали об одном\n" +
     "пошлеце\n" +
-    "    лжеце\n" +
-    "        льстеце\n" +
+    "\u00A0\u00A0\u00A0\u00A0лжеце\n" +
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0льстеце\n" +
     "\n" +
     "надоест мысль\n" +
     "о конце\n" +
@@ -747,6 +747,12 @@ const HomePage = () => {
       <>
         {!selectedNote && (
           <div className="flex flex-col gap-7 items-center justify-center h-full">
+            {isDecember20 && (
+              <div className="w-full max-w-2xl bg-gray-100 border border-gray-300 text-gray-800 px-6 py-4 rounded-md text-center shadow-sm text-sm md:text-base">
+                сегодня день рождения. очень хорошая ты очень люблю ценю и скучаю. всегда жду когда мы снова сможем пойти гулять, в прошлый раз получилось лучший раз в жизни гулять, вероятно следующий будет не хуже. надеюсь ты сегодня хорошо позавтракала? заметка bt22april не знаю видела ли ты ее раньше, я написал ее в париже и там есть ты в посвяящении.
+              </div>
+            )}
+
             <h2 className="text-xl font-semibold text-center">
               бессмысленный текст, безымянный, безумный текст,
               бесполезный текст, бессловесный, багровый текст,
@@ -779,6 +785,8 @@ const HomePage = () => {
     );
   };
 
+  const today = new Date();
+  const isDecember20 = today.getMonth() === 11 && today.getDate() === 20;
 
   return (
     <div>
